@@ -1,0 +1,21 @@
+2026-02-20 18:46:28,566 - INFO - Job started
+2026-02-20 18:46:28,568 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 18:46:28,606 - INFO - Data loaded: 10 rows
+2026-02-20 18:46:28,610 - INFO - Rolling mean calculated with window=5
+2026-02-20 18:46:28,611 - INFO - Signals generated
+2026-02-20 18:46:28,614 - INFO - Metrics: signal_rate=0.6, rows_processed=10
+2026-02-20 18:46:28,614 - INFO - Job completed successfully in 46ms
+2026-02-20 18:55:34,621 - INFO - Job started
+2026-02-20 18:55:34,625 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 18:55:34,637 - INFO - Data loaded: 10 rows
+2026-02-20 18:55:34,645 - INFO - Rolling mean calculated with window=5
+2026-02-20 18:55:34,647 - INFO - Signals generated
+2026-02-20 18:55:34,649 - INFO - Metrics: signal_rate=0.6, rows_processed=10
+2026-02-20 18:55:34,650 - INFO - Job completed successfully in 28ms
+2026-02-20 19:12:24,833 - INFO - Job started
+2026-02-20 19:12:24,834 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 19:12:24,850 - INFO - Data loaded: 10000 rows
+2026-02-20 19:12:24,851 - INFO - Rolling mean calculated with window=5
+2026-02-20 19:12:24,851 - INFO - Signals generated
+2026-02-20 19:12:24,852 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-20 19:12:24,852 - INFO - Job completed successfully in 19ms
